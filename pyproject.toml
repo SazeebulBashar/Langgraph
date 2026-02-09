@@ -6,9 +6,11 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "langchain>=0.3.27",
+    "langchain-community>=0.3.31",
     "langchain-google-genai>=2.1.12",
     "langchain-openai>=0.3.35",
     "notebook>=7.5.3",
+    "ollama>=0.6.1",
     "pip>=26.0.1",
     "python-dotenv>=1.2.1",
 ]
